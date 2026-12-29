@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Paper bot — live positions</title>
+<style>
+  :root {
+    --bg: #0b0f14; --card: #131a22; --card2: #18212b; --line: #243040;
+    --text: #e6edf3; --muted: #8b98a8; --green: #2ecc71; --red: #ff5c5c;
+    --accent: #f0b90b; --blue: #4da3ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%; }
+  body { padding: 14px 12px 40px; max-width: 1280px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 10px; }
+  h1 { font-size: 20px; margin: 0; font-weight: 700; }
+  .paper { background: rgba(240,185,11,.14); color: var(--accent); border: 1px solid rgba(240,185,11,.45);
+    border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 600; }
+  .status { margin-left: auto; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); display: inline-block; }
+  .dot.live { background: var(--green); box-shadow: 0 0 0 0 rgba(46,204,113,.6); animation: pulse 2s infinite; }
+  .dot.stale { background: var(--red); }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(46,204,113,.55);} 70% { box-shadow: 0 0 0 8px rgba(46,204,113,0);} 100% { box-shadow: 0 0 0 0 rgba(46,204,113,0);} }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 10px 0 16px; }
+  .metric { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .metric .k { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+  .metric .v { font-size: 21px; font-weight: 700; font-variant-numeric: tabular-nums; transition: color .3s; }
+  .metric .s { color: var(--muted); font-size: 12px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .pos { color: var(--green) !important; } .neg { color: var(--red) !important; }
+  h2 { font-size: 15px; margin: 18px 0 8px; color: var(--text); }
+  h2 small { color: var(--muted); font-weight: 400; margin-left: 6px; }
+  .wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { padding: 9px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  th { color: var(--muted); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .03em; background: var(--card2); position: sticky; top: 0; }
+  th:first-child, td:first-child { text-align: left; }
+  tr:last-child td { border-bottom: none; }
+  td.coin a { color: var(--text); text-decoration: none; font-weight: 700; }
+  td.coin a:hover { color: var(--blue); }
+  td.coin .sub { display: block; color: var(--muted); font-size: 11px; font-weight: 400; }
+  .tag { display: inline-block; font-size: 10.5px; padding: 1px 6px; border-radius: 6px; margin-left: 4px; border: 1px solid var(--line); color: var(--muted); }
+  .tag.tp { color: var(--green); border-color: rgba(46,204,113,.5); }
+  .px { transition: background-color .9s ease, color .3s; border-radius: 5px; padding: 2px 4px; display: inline-block; }
+  .px.up { animation: flashUp .9s ease; } .px.down { animation: flashDown .9s ease; }
+  @keyframes flashUp { 0% { background: rgba(46,204,113,.45); color: #fff; } 100% { background: transparent; } }
+  @keyframes flashDown { 0% { background: rgba(255,92,92,.45); color: #fff; } 100% { background: transparent; } }
+  canvas.spark { width: 110px; height: 32px; display: block; margin-left: auto; }
+  .empty { padding: 18px; color: var(--muted); text-align: center; }
+  .note { color: var(--muted); font-size: 12px; margin-top: 14px; line-height: 1.5; }
+  .err { color: var(--red); font-size: 12.5px; margin: 6px 0; }
+  footer { margin-top: 22px; color: var(--muted); font-size: 11.5px; }
+  @media (max-width: 640px) {
+    body { padding: 10px 8px 30px; }
+    .metric .v { font-size: 18px; }
+    th, td { padding: 8px 7px; font-size: 12px; }
+    canvas.spark { width: 80px; height: 28px; }
+    .status { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Paper bot — live positions</h1>
+  <span class="paper">Paper trading — simulated, no real money</span>
+  <div class="status"><span class="dot" id="dot"></span><span id="statusText">Connecting…</span></div>
+</header>
+<div class="err" id="err" hidden></div>
+
+<section class="metrics">
+  <div class="metric"><div class="k">Paper balance (equity)</div><div class="v" id="mEquity">—</div><div class="s" id="mEquitySub">cash + live value of positions</div></div>
+  <div class="metric"><div class="k">Total vs $250 start</div><div class="v" id="mTotal">—</div><div class="s" id="mTotalSub"></div></div>
+  <div class="metric"><div class="k">Open P/L (unrealized)</div><div class="v" id="mOpen">—</div><div class="s" id="mOpenSub">after 2% simulated exit cost</div></div>
+  <div class="metric"><div class="k">Closed P/L (realized)</div><div class="v" id="mClosed">—</div><div class="s" id="mClosedSub"></div></div>
+  <div class="metric"><div class="k">Cash</div><div class="v" id="mCash">—</div><div class="s" id="mCashSub"></div></div>
+</section>
+
+<h2>Open positions <small id="openCount"></small></h2>
+<div class="wrap">
+  <table id="posTable">
+    <thead><tr>
+      <th>Coin</th><th>Chart</th><th>Entry price</th><th>Entry mcap</th><th>Price now</th><th>Mcap now</th>
+      <th>Change</th><th>Value</th><th>P/L</th><th>Held</th><th>Liquidity</th>
+    </tr></thead>
+    <tbody id="posBody"><tr><td colspan="11" class="empty">Loading…</td></tr></tbody>
+  </table>
+</div>
+
+<h2>Recent closed trades <small id="closedCount"></small></h2>
+<div class="wrap">
+  <table>
+    <thead><tr><th>Coin</th><th>Closed</th><th>Reason</th><th>Entry price</th><th>Exit price</th><th>Change</th><th>Held</th><th>Realized P/L</th></tr></thead>
+    <tbody id="closedBody"><tr><td colspan="8" class="empty">Loading…</td></tr></tbody>
+  </table>
+</div>
+
+<p class="note">
+  Prices, market caps and liquidity come straight from DexScreener every 5 seconds. The list of open positions
+  (entries, partial sells, exits, cash) is published by the bot whenever it buys or sells, and at least every 10 minutes;
+  this page re-reads it every 30 seconds. Value = tokens × live price × (1 − 2% simulated exit cost).
+  Tap a coin name to open its live chart on DexScreener. The mini chart shows prices collected since this page was opened.
+</p>
+<footer id="foot">Bot positions file: —</footer>
+
+<script>
+(function () {
+  "use strict";
+  var POS_URL = "positions.json";
+  var POS_REFRESH_MS = 30000;
+  var PRICE_POLL_MS = 5000;
+  var DEX = "https://api.dexscreener.com/tokens/v1/solana/";
+  var SPARK_MAX = 720; // ~1 hour of 5 s samples
+
+  var state = { data: null, live: {}, hist: {}, lastPriceAt: 0, lastPriceOk: false, lastPosOk: false, prevPx: {} };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function num(x) { var n = typeof x === "number" ? x : parseFloat(x); return isFinite(n) ? n : null; }
+  function usd(x, d) { if (x === null || x === undefined || !isFinite(x)) return "—"; d = d === undefined ? 2 : d;
+    return (x < 0 ? "−$" : "$") + Math.abs(x).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function signedUsd(x) { if (x === null || !isFinite(x)) return "—"; return (x > 0 ? "+" : x < 0 ? "−" : "") + "$" + Math.abs(x).toFixed(2); }
+  function pct(x) { if (x === null || !isFinite(x)) return "—"; return (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(2) + "%"; }
+  function cls(x) { return x > 0 ? "pos" : x < 0 ? "neg" : ""; }
+  function compact(x) { if (x === null || !isFinite(x)) return "—";
+    var a = Math.abs(x);
+    if (a >= 1e9) return "$" + (x / 1e9).toFixed(2) + "B";
+    if (a >= 1e6) return "$" + (x / 1e6).toFixed(2) + "M";
+    if (a >= 1e3) return "$" + (x / 1e3).toFixed(1) + "k";
+    return "$" + x.toFixed(0); }
+  function price(x) { if (x === null || !isFinite(x)) return "—";
+    if (x >= 1) return "$" + x.toFixed(4);
+    if (x >= 0.01) return "$" + x.toFixed(5);
+    // small prices: 4 significant digits
+    var s = x.toPrecision(4);
+    if (s.indexOf("e") >= 0) { s = x.toFixed(Math.min(12, Math.max(0, 3 - Math.floor(Math.log10(x))))); }
+    return "$" + s; }
+  function held(hours) { if (hours === null || !isFinite(hours)) return "—";
+    var m = Math.max(0, Math.round(hours * 60)); var h = Math.floor(m / 60); m = m % 60;
+    if (h >= 24) { var d = Math.floor(h / 24); return d + "d " + (h % 24) + "h"; }
+    return h > 0 ? h + "h " + String(m).padStart(2, "0") + "m" : m + "m"; }
+  function esc(s) { return String(s === null || s === undefined ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function fmtTime(iso) { if (!iso) return "—"; var d = new Date(iso); if (isNaN(d)) return esc(iso);
+    return d.toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }); }
+  function ago(ms) { var s = Math.max(0, Math.round(ms / 1000));
+    if (s < 60) return s + " s ago"; if (s < 3600) return Math.floor(s / 60) + " min ago"; return Math.floor(s / 3600) + " h ago"; }
+  var REASONS = { stop_loss: "Stop loss", take_profit_1: "Take profit +40%", take_profit_half: "Take profit +80%",
+    trailing_stop: "Trailing stop", time_stop: "Time limit", liquidity_drop: "Liquidity drop", manual: "Manual" };
+
+  function showErr(msg) { var e = $("err"); if (!msg) { e.hidden = true; e.textContent = ""; } else { e.hidden = false; e.textContent = msg; } }
+
+  // ---------- positions.json ----------
+  function loadPositions() {
+    return fetch(POS_URL + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("positions.json HTTP " + r.status); return r.json(); })
+      .then(function (d) {
+        state.data = d; state.lastPosOk = true;
+        var open = {};
+        (d.positions || []).forEach(function (p) { open[p.mint] = true; });
+        Object.keys(state.hist).forEach(function (m) { if (!open[m]) delete state.hist[m]; });
+        buildRows();
+        renderClosed();
+        return pollPrices();
+      })
+      .catch(function (e) { state.lastPosOk = false; showErr("Could not load positions.json: " + e.message); });
+  }
+
+  // ---------- DexScreener ----------
+  function pollPrices() {
+    var d = state.data; if (!d) return Promise.resolve();
+    var mints = (d.positions || []).map(function (p) { return p.mint; }).filter(Boolean);
+    if (!mints.length) { state.lastPriceAt = Date.now(); state.lastPriceOk = true; render(); return Promise.resolve(); }
+    var chunks = [];
+    for (var i = 0; i < mints.length; i += 30) chunks.push(mints.slice(i, i + 30));
+    return Promise.all(chunks.map(function (c) {
+      return fetch(DEX + c.join(",") + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("DexScreener HTTP " + r.status); return r.json(); });
+    })).then(function (lists) {
+      var best = {};
+      lists.forEach(function (list) {
+        (Array.isArray(list) ? list : []).forEach(function (pr) {
+          if (!pr || pr.chainId !== "solana") return;
+          var m = pr.baseToken && pr.baseToken.address; if (!m) return;
+          var liq = num(pr.liquidity && pr.liquidity.usd) || 0;
+          if (!best[m] || liq > best[m].liq) best[m] = { liq: liq, pair: pr };
+        });
+      });
+      var now = Date.now();
+      mints.forEach(function (m) {
+        var b = best[m]; if (!b) return;
+        var pr = b.pair; var px = num(pr.priceUsd); if (!px) return;
+        var mc = num(pr.marketCap); if (mc === null) mc = num(pr.fdv);
+        state.live[m] = { price: px, mcap: mc, liq: b.liq || null, pair: pr.pairAddress, at: now };
+        var h = state.hist[m];
+        if (!h) {
+          h = state.hist[m] = [];
+          // seed with the price 5 minutes ago, derived from DexScreener's m5 change
+          var m5 = num(pr.priceChange && pr.priceChange.m5);
+          if (m5 !== null && m5 > -100) h.push({ t: now - 300000, p: px / (1 + m5 / 100), seed: true });
+        }
+        h.push({ t: now, p: px });
+        if (h.length > SPARK_MAX) h.splice(0, h.length - SPARK_MAX);
+      });
+      state.lastPriceAt = now; state.lastPriceOk = true;
+      if (state.lastPosOk) showErr("");
+      render();
+    }).catch(function (e) {
+      state.lastPriceOk = false;
+      showErr("Live prices unavailable right now (" + e.message + "). Showing the bot's last published prices.");
+      render();
+    });
+  }
+
+  // ---------- rendering ----------
+  function buildRows() {
+    var d = state.data; var body = $("posBody");
+    var ps = (d && d.positions) || [];
+    $("openCount").textContent = ps.length ? "(" + ps.length + ")" : "";
+    if (!ps.length) { body.innerHTML = '<tr><td colspan="11" class="empty">No open positions right now.</td></tr>'; return; }
+    body.innerHTML = ps.map(function (p) {
+      var m = esc(p.mint);
+      var tags = "";
+      if (p.tp1_taken) tags += '<span class="tag tp">TP1 +40%</span>';
+      if (p.partial_taken || p.tp2_taken) tags += '<span class="tag tp">TP2 +80%</span>';
+      return '<tr data-mint="' + m + '">' +
+        '<td class="coin"><a href="https://dexscreener.com/solana/' + m + '" target="_blank" rel="noopener">' + esc(p.symbol || "?") + ' ↗</a>' + tags +
+          '<span class="sub">bought ' + fmtTime(p.entry_time) + '</span></td>' +
+        '<td><canvas class="spark" width="220" height="64"></canvas></td>' +
+        '<td class="c-entry"></td><td class="c-emc"></td>' +
+        '<td><span class="px c-px"></span></td><td class="c-mc"></td>' +
+        '<td class="c-chg"></td><td class="c-val"></td><td class="c-pnl"></td><td class="c-held"></td><td class="c-liq"></td>' +
+        '</tr>';
+    }).join("");
+  }
+
+  function render() {
+    var d = state.data; if (!d) return;
+    var haircut = num(d.haircut_pct); if (haircut === null) haircut = 0.02;
+    var cash = num(d.cash_usd) || 0;
+    var start = num(d.starting_balance_usd) || 250;
+    var realized = num(d.realized_pnl_usd) || 0;
+    var openVal = 0, openPnl = 0, now = Date.now();
+    (d.positions || []).forEach(function (p) {
+      var live = state.live[p.mint];
+      var px = live ? live.price : num(p.last_price);
+      var entry = num(p.entry_price);
+      var tokens = num(p.tokens) || 0;
+      var cost = num(p.cost_remaining_usd);
+      var mc = live ? live.mcap : num(p.last_mcap);
+      var liq = live ? live.liq : num(p.last_liquidity);
+      var emc = num(p.entry_mcap);
+      if (emc === null && mc !== null && entry && px) emc = mc * entry / px;
+      var chg = (px && entry) ? (px / entry - 1) * 100 : null;
+      var val = px ? tokens * px * (1 - haircut) : null;
+      var pnl = (val !== null && cost !== null) ? val - cost : null;
+      if (val !== null) openVal += val;
+      if (pnl !== null) openPnl += pnl;
+      var row = document.querySelector('#posBody tr[data-mint="' + cssEscape(p.mint) + '"]');
+      if (!row) return;
+      row.querySelector(".c-entry").textContent = price(entry);
+      row.querySelector(".c-emc").textContent = compact(emc);
+      var pxEl = row.querySelector(".c-px");
+      var prev = state.prevPx[p.mint];
+      pxEl.textContent = price(px) + (live ? "" : " *");
+      if (px && prev && px !== prev) {
+        pxEl.classList.remove("up", "down"); void pxEl.offsetWidth;
+        pxEl.classList.add(px > prev ? "up" : "down");
+      }
+      if (px) state.prevPx[p.mint] = px;
+      row.querySelector(".c-mc").textContent = compact(mc);
+      var c = row.querySelector(".c-chg"); c.textContent = pct(chg); c.className = "c-chg " + cls(chg);
+      row.querySelector(".c-val").textContent = usd(val);
+      var pl = row.querySelector(".c-pnl");
+      pl.innerHTML = signedUsd(pnl) + (pnl !== null && cost ? ' <span class="sub" style="display:inline;color:inherit;font-size:11px">(' + pct(pnl / cost * 100) + ')</span>' : "");
+      pl.className = "c-pnl " + cls(pnl);
+      var et = p.entry_time ? new Date(p.entry_time).getTime() : null;
+      row.querySelector(".c-held").textContent = et ? held((now - et) / 3600000) : "—";
+      row.querySelector(".c-liq").textContent = compact(liq);
+      drawSpark(row.querySelector("canvas.spark"), state.hist[p.mint], entry);
+    });
+    var equity = cash + openVal;
+    var tot = equity - start;
+    setMetric("mEquity", usd(equity), "");
+    var mt = $("mTotal"); mt.textContent = signedUsd(tot) + " (" + pct(start ? tot / start * 100 : 0) + ")"; mt.className = "v " + cls(tot);
+    $("mTotalSub").textContent = "start " + usd(start, 0);
+    var mo = $("mOpen"); mo.textContent = signedUsd(openPnl); mo.className = "v " + cls(openPnl);
+    var mcl = $("mClosed"); mcl.textContent = signedUsd(realized); mcl.className = "v " + cls(realized);
+    setMetric("mCash", usd(cash), "");
+    $("mCashSub").textContent = (d.positions || []).length + " open · positions " + usd(openVal);
+    var gen = d.generated ? new Date(d.generated) : null;
+    $("foot").textContent = "Bot positions file: " + (gen && !isNaN(gen) ? "published " + fmtTime(d.generated) + " (" + ago(now - gen.getTime()) + ")" : "—") +
+      (d.bot_last_loop ? " · bot last loop " + fmtTime(d.bot_last_loop) : "");
+    updateStatus();
+  }
+  function setMetric(id, text) { $(id).textContent = text; }
+  function cssEscape(s) { return window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/"/g, '\\"'); }
+
+  function renderClosed() {
+    var d = state.data; var body = $("closedBody");
+    var cs = (d && d.closed_trades) || [];
+    $("closedCount").textContent = cs.length ? "(last " + cs.length + ")" : "";
+    if (!cs.length) { body.innerHTML = '<tr><td colspan="8" class="empty">No closed trades yet.</td></tr>'; return; }
+    body.innerHTML = cs.map(function (t) {
+      var chg = (num(t.entry_price) && num(t.exit_price)) ? (t.exit_price / t.entry_price - 1) * 100 : null;
+      var hh = (t.entry_time && t.exit_time) ? (new Date(t.exit_time) - new Date(t.entry_time)) / 3600000 : null;
+      var r = num(t.realized_usd);
+      var partial = t.side === "SELL_PARTIAL" ? ' <span class="tag tp">partial</span>' : "";
+      return '<tr><td class="coin"><a href="https://dexscreener.com/solana/' + esc(t.mint) + '" target="_blank" rel="noopener">' + esc(t.symbol) + ' ↗</a>' + partial + '</td>' +
+        '<td>' + fmtTime(t.exit_time) + '</td><td>' + esc(REASONS[t.reason] || t.reason || "") + '</td>' +
+        '<td>' + price(num(t.entry_price)) + '</td><td>' + price(num(t.exit_price)) + '</td>' +
+        '<td class="' + cls(chg) + '">' + pct(chg) + '</td><td>' + held(hh) + '</td>' +
+        '<td class="' + cls(r) + '">' + signedUsd(r) + '</td></tr>';
+    }).join("");
+  }
+
+  function drawSpark(cv, h, entry) {
+    if (!cv) return;
+    var ctx = cv.getContext("2d"); var W = cv.width, H = cv.height;
+    ctx.clearRect(0, 0, W, H);
+    if (!h || h.length < 2) { ctx.fillStyle = "#8b98a8"; ctx.font = "20px sans-serif"; ctx.fillText("…", 8, H / 2 + 7); return; }
+    var ps = h.map(function (x) { return x.p; });
+    var lo = Math.min.apply(null, ps), hi = Math.max.apply(null, ps);
+    if (entry) { lo = Math.min(lo, entry); hi = Math.max(hi, entry); }
+    if (hi - lo < hi * 1e-6) { hi = hi * 1.001 + 1e-12; lo = lo * 0.999; }
+    var t0 = h[0].t, t1 = h[h.length - 1].t; if (t1 <= t0) t1 = t0 + 1;
+    var X = function (t) { return 4 + (t - t0) / (t1 - t0) * (W - 8); };
+    var Y = function (p) { return H - 5 - (p - lo) / (hi - lo) * (H - 10); };
+    if (entry) {
+      ctx.strokeStyle = "rgba(139,152,168,.55)"; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(0, Y(entry)); ctx.lineTo(W, Y(entry)); ctx.stroke(); ctx.setLineDash([]);
+    }
+    var up = ps[ps.length - 1] >= (entry || ps[0]);
+    var col = up ? "#2ecc71" : "#ff5c5c";
+    ctx.beginPath();
+    h.forEach(function (x, i) { var xx = X(x.t), yy = Y(x.p); if (i === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); });
+    ctx.strokeStyle = col; ctx.lineWidth = 2.5; ctx.lineJoin = "round"; ctx.stroke();
+    ctx.lineTo(X(t1), H); ctx.lineTo(X(t0), H); ctx.closePath();
+    ctx.fillStyle = up ? "rgba(46,204,113,.13)" : "rgba(255,92,92,.13)"; ctx.fill();
+    var last = h[h.length - 1];
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(X(last.t), Y(last.p), 3.5, 0, Math.PI * 2); ctx.fill();
+  }
+
+  function updateStatus() {
+    var dot = $("dot"), txt = $("statusText");
+    if (!state.lastPriceAt) { dot.className = "dot"; txt.textContent = "Connecting…"; return; }
+    var age = Date.now() - state.lastPriceAt;
+    var ok = state.lastPriceOk && age < 20000;
+    dot.className = "dot " + (ok ? "live" : "stale");
+    txt.textContent = (state.lastPriceOk ? "Live · last update " : "Price feed error · last update ") + ago(age) +
+      (document.hidden ? " (paused)" : "");
+  }
+
+  // ---------- loops ----------
+  var priceTimer = null, posTimer = null;
+  function startLoops() {
+    stopLoops();
+    priceTimer = setInterval(function () { pollPrices(); }, PRICE_POLL_MS);
+    posTimer = setInterval(loadPositions, POS_REFRESH_MS);
+  }
+  function stopLoops() { if (priceTimer) clearInterval(priceTimer); if (posTimer) clearInterval(posTimer); priceTimer = posTimer = null; }
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) { stopLoops(); updateStatus(); }
+    else { loadPositions(); startLoops(); }
+  });
+  setInterval(function () { if (state.data) render(); else updateStatus(); }, 1000);
+
+  loadPositions().then(startLoops);
+})();
+</script>
+</body>
+</html>
