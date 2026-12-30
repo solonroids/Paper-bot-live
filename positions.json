@@ -1,5 +1,5 @@
 {
- "bot_last_loop": "2026-12-30T19:51:10+01:00",
+ "bot_last_loop": "2026-12-30T20:04:28+01:00",
  "cash_usd": 122.85262,
  "closed_trades": [
   {
@@ -283,7 +283,7 @@
    "tokens": 66747.83203
   }
  ],
- "generated": "2026-12-30T19:51:13+01:00",
+ "generated": "2026-12-30T20:04:31+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -316,8 +316,8 @@
    "entry_mcap": null,
    "entry_price": 0.0002991,
    "entry_time": "2026-12-30T17:21:16+01:00",
-   "last_liquidity": 38139.52,
-   "last_price": 0.0002593,
+   "last_liquidity": 37418.57,
+   "last_price": 0.0002505,
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
    "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
    "partial_taken": false,
@@ -336,8 +336,8 @@
    "entry_mcap": null,
    "entry_price": 0.0001337,
    "entry_time": "2026-12-30T18:41:09+01:00",
-   "last_liquidity": 23723.81,
-   "last_price": 0.0001287,
+   "last_liquidity": 23601.97,
+   "last_price": 0.0001277,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
    "partial_taken": false,
@@ -356,8 +356,8 @@
    "entry_mcap": null,
    "entry_price": 0.0006777,
    "entry_time": "2026-12-30T18:58:36+01:00",
-   "last_liquidity": 59061.97,
-   "last_price": 0.0006219,
+   "last_liquidity": 55958.4,
+   "last_price": 0.0005604,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
