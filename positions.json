@@ -1,5 +1,5 @@
 {
- "bot_last_loop": "2026-12-30T11:19:52+01:00",
+ "bot_last_loop": "2026-12-30T11:29:58+01:00",
  "cash_usd": 96.23123,
  "closed_trades": [
   {
@@ -227,7 +227,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T11:19:55+01:00",
+ "generated": "2026-12-30T11:30:01+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -260,7 +260,7 @@
    "entry_mcap": null,
    "entry_price": 0.000142,
    "entry_time": "2026-12-30T05:14:33+01:00",
-   "last_liquidity": 29619.78,
+   "last_liquidity": 29627.83,
    "last_price": 0.0001971,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
@@ -280,8 +280,8 @@
    "entry_mcap": null,
    "entry_price": 5.947e-05,
    "entry_time": "2026-12-30T10:33:55+01:00",
-   "last_liquidity": 22284.54,
-   "last_price": 5.414e-05,
+   "last_liquidity": 23400.32,
+   "last_price": 5.963e-05,
    "mint": "62j4hTUNWYJLi3JTVanJuE9KYHJcpd7wrk3oYf5L9mMX",
    "pair": "BzJHaUHvGgYQHNX63ps5eU9YyckrJ7zw91cxKAMzXAaA",
    "partial_taken": false,
@@ -300,8 +300,8 @@
    "entry_mcap": null,
    "entry_price": 0.0001131,
    "entry_time": "2026-12-30T11:19:16+01:00",
-   "last_liquidity": 25173.6,
-   "last_price": 0.0001077,
+   "last_liquidity": 24981.45,
+   "last_price": 0.0001062,
    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
    "pair": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
    "partial_taken": false,
@@ -320,8 +320,8 @@
    "entry_mcap": null,
    "entry_price": 0.0002977,
    "entry_time": "2026-12-30T11:19:20+01:00",
-   "last_liquidity": 40805.94,
-   "last_price": 0.0002937,
+   "last_liquidity": 39103.94,
+   "last_price": 0.0002702,
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
    "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
    "partial_taken": false,
@@ -340,8 +340,8 @@
    "entry_mcap": null,
    "entry_price": 0.0005398,
    "entry_time": "2026-12-30T11:19:52+01:00",
-   "last_liquidity": 52918.22,
-   "last_price": 0.0005398,
+   "last_liquidity": 55773.94,
+   "last_price": 0.0005983,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
