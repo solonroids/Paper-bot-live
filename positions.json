@@ -1,7 +1,21 @@
 {
- "bot_last_loop": "2026-12-30T11:55:09+01:00",
- "cash_usd": 87.835335,
+ "bot_last_loop": "2026-12-30T11:55:44+01:00",
+ "cash_usd": 96.463349,
  "closed_trades": [
+  {
+   "entry_price": 0.0005398,
+   "entry_time": "2026-12-30T11:19:52+01:00",
+   "exit_price": 0.0007756,
+   "exit_time": "2026-12-30T11:55:44+01:00",
+   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+   "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
+   "proceeds_usd": 8.628014,
+   "realized_usd": 2.378014,
+   "reason": "take_profit_1",
+   "side": "SELL_PARTIAL",
+   "symbol": "AINN",
+   "tokens": 11351.335644
+  },
   {
    "entry_price": 5.947e-05,
    "entry_time": "2026-12-30T10:33:55+01:00",
@@ -241,7 +255,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T11:55:12+01:00",
+ "generated": "2026-12-30T11:55:47+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -274,8 +288,8 @@
    "entry_mcap": null,
    "entry_price": 0.000142,
    "entry_time": "2026-12-30T05:14:33+01:00",
-   "last_liquidity": 30886.14,
-   "last_price": 0.0002132,
+   "last_liquidity": 30898.05,
+   "last_price": 0.0002133,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
    "partial_taken": false,
@@ -294,8 +308,8 @@
    "entry_mcap": null,
    "entry_price": 0.0001131,
    "entry_time": "2026-12-30T11:19:16+01:00",
-   "last_liquidity": 25399.67,
-   "last_price": 0.0001094,
+   "last_liquidity": 25755.31,
+   "last_price": 0.0001124,
    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
    "pair": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
    "partial_taken": false,
@@ -314,8 +328,8 @@
    "entry_mcap": null,
    "entry_price": 0.0002977,
    "entry_time": "2026-12-30T11:19:20+01:00",
-   "last_liquidity": 36694.47,
-   "last_price": 0.0002383,
+   "last_liquidity": 37156.47,
+   "last_price": 0.0002441,
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
    "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
    "partial_taken": false,
@@ -326,7 +340,7 @@
    "tp1_taken": false
   },
   {
-   "cost_remaining_usd": 25.0,
+   "cost_remaining_usd": 18.75,
    "cost_usd": 25.0,
    "dex": "pumpswap",
    "entry_fill_price": 0.000550596,
@@ -334,16 +348,16 @@
    "entry_mcap": null,
    "entry_price": 0.0005398,
    "entry_time": "2026-12-30T11:19:52+01:00",
-   "last_liquidity": 62877.11,
-   "last_price": 0.0007481,
+   "last_liquidity": 64085.57,
+   "last_price": 0.0007756,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
-   "realized_usd": 0.0,
+   "realized_usd": 2.378,
    "symbol": "AINN",
-   "tokens": 45405.342574228656,
+   "tokens": 34054.006930671494,
    "tokens_initial": 45405.342574228656,
-   "tp1_taken": false
+   "tp1_taken": true
   },
   {
    "cost_remaining_usd": 25.0,
@@ -354,8 +368,8 @@
    "entry_mcap": null,
    "entry_price": 0.0002686,
    "entry_time": "2026-12-30T11:55:09+01:00",
-   "last_liquidity": 39375.31,
-   "last_price": 0.0002745,
+   "last_liquidity": 39663.01,
+   "last_price": 0.0002784,
    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
    "pair": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
    "partial_taken": false,
@@ -366,6 +380,6 @@
    "tp1_taken": false
   }
  ],
- "realized_pnl_usd": -24.664665,
+ "realized_pnl_usd": -22.286651,
  "starting_balance_usd": 250.0
 }
