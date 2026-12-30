@@ -1,7 +1,21 @@
 {
- "bot_last_loop": "2026-12-30T05:15:05+01:00",
+ "bot_last_loop": "2026-12-30T05:20:39+01:00",
  "cash_usd": 162.957161,
  "closed_trades": [
+  {
+   "entry_price": 9.18e-05,
+   "entry_time": "2026-12-30T05:14:32+01:00",
+   "exit_price": 0.0001386,
+   "exit_time": "2026-12-30T06:35:49+01:00",
+   "mint": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
+   "pair": "8d6wJCodsRUdc5xVB1kUUE7BMxkh94VRUFKgowxom4S4",
+   "proceeds_usd": 9.066225,
+   "realized_usd": 2.816225,
+   "reason": "take_profit_1",
+   "side": "SELL_PARTIAL",
+   "symbol": "GLORP",
+   "tokens": 66747.83203
+  },
   {
    "entry_price": 0.0002729,
    "entry_time": "2026-12-29T20:52:32+01:00",
@@ -157,7 +171,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T05:15:08+01:00",
+ "generated": "2026-12-30T06:35:52+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -170,8 +184,8 @@
    "entry_mcap": null,
    "entry_price": 9.18e-05,
    "entry_time": "2026-12-30T05:14:32+01:00",
-   "last_liquidity": 25177.84,
-   "last_price": 9.18e-05,
+   "last_liquidity": 25500.04,
+   "last_price": 9.408e-05,
    "mint": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
    "pair": "8d6wJCodsRUdc5xVB1kUUE7BMxkh94VRUFKgowxom4S4",
    "partial_taken": false,
@@ -190,8 +204,8 @@
    "entry_mcap": null,
    "entry_price": 0.000142,
    "entry_time": "2026-12-30T05:14:33+01:00",
-   "last_liquidity": 24426.32,
-   "last_price": 0.000142,
+   "last_liquidity": 24520.34,
+   "last_price": 0.0001426,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
    "partial_taken": false,
