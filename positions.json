@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2026-12-30T11:44:21+01:00",
- "cash_usd": 112.835335,
+ "bot_last_loop": "2026-12-30T11:55:09+01:00",
+ "cash_usd": 87.835335,
  "closed_trades": [
   {
    "entry_price": 5.947e-05,
@@ -115,8 +115,8 @@
    "tokens": 117047.77422
   },
   {
-   "entry_price": 0.0001193,
-   "entry_time": "2026-12-29T19:43:03+01:00",
+   "entry_price": 0.0002686,
+   "entry_time": "2026-12-30T11:55:09+01:00",
    "exit_price": 6.937e-05,
    "exit_time": "2026-12-30T05:14:19+01:00",
    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
@@ -171,8 +171,8 @@
    "tokens": 117047.77422
   },
   {
-   "entry_price": 0.0001193,
-   "entry_time": "2026-12-29T19:43:03+01:00",
+   "entry_price": 0.0002686,
+   "entry_time": "2026-12-30T11:55:09+01:00",
    "exit_price": 6.887e-05,
    "exit_time": "2026-12-30T05:13:39+01:00",
    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
@@ -213,8 +213,8 @@
    "tokens": 32018.032556
   },
   {
-   "entry_price": 0.0001193,
-   "entry_time": "2026-12-29T19:43:03+01:00",
+   "entry_price": 0.0002686,
+   "entry_time": "2026-12-30T11:55:09+01:00",
    "exit_price": 0.0001703,
    "exit_time": "2026-12-29T21:25:42+01:00",
    "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
@@ -241,7 +241,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T11:44:24+01:00",
+ "generated": "2026-12-30T11:55:12+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -254,8 +254,8 @@
    "entry_mcap": null,
    "entry_price": 9.18e-05,
    "entry_time": "2026-12-30T05:14:32+01:00",
-   "last_liquidity": 33309.17,
-   "last_price": 0.0001546,
+   "last_liquidity": 33360.54,
+   "last_price": 0.000155,
    "mint": "8qBhCNYKGMriCcdjqjezggMMR22YrytV7mX4oPadpump",
    "pair": "8d6wJCodsRUdc5xVB1kUUE7BMxkh94VRUFKgowxom4S4",
    "partial_taken": false,
@@ -274,8 +274,8 @@
    "entry_mcap": null,
    "entry_price": 0.000142,
    "entry_time": "2026-12-30T05:14:33+01:00",
-   "last_liquidity": 30748.98,
-   "last_price": 0.0002119,
+   "last_liquidity": 30886.14,
+   "last_price": 0.0002132,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
    "partial_taken": false,
@@ -294,8 +294,8 @@
    "entry_mcap": null,
    "entry_price": 0.0001131,
    "entry_time": "2026-12-30T11:19:16+01:00",
-   "last_liquidity": 25862.94,
-   "last_price": 0.0001137,
+   "last_liquidity": 25399.67,
+   "last_price": 0.0001094,
    "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
    "pair": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
    "partial_taken": false,
@@ -314,8 +314,8 @@
    "entry_mcap": null,
    "entry_price": 0.0002977,
    "entry_time": "2026-12-30T11:19:20+01:00",
-   "last_liquidity": 38707.43,
-   "last_price": 0.0002653,
+   "last_liquidity": 36694.47,
+   "last_price": 0.0002383,
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
    "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
    "partial_taken": false,
@@ -334,8 +334,8 @@
    "entry_mcap": null,
    "entry_price": 0.0005398,
    "entry_time": "2026-12-30T11:19:52+01:00",
-   "last_liquidity": 61590.91,
-   "last_price": 0.0007258,
+   "last_liquidity": 62877.11,
+   "last_price": 0.0007481,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
@@ -343,6 +343,26 @@
    "symbol": "AINN",
    "tokens": 45405.342574228656,
    "tokens_initial": 45405.342574228656,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.00027397200000000004,
+   "entry_liquidity": 38937.3,
+   "entry_mcap": null,
+   "entry_price": 0.0002686,
+   "entry_time": "2026-12-30T11:55:09+01:00",
+   "last_liquidity": 39375.31,
+   "last_price": 0.0002745,
+   "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+   "pair": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "symbol": "MOLLOP",
+   "tokens": 91250.20075044164,
+   "tokens_initial": 91250.20075044164,
    "tp1_taken": false
   }
  ],
