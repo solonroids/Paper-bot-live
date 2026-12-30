@@ -3,6 +3,62 @@
  "cash_usd": 136.779902,
  "closed_trades": [
   {
+   "entry_price": 0.0002729,
+   "entry_time": "2026-12-29T20:52:32+01:00",
+   "exit_price": 0.0002228,
+   "exit_time": "2026-12-30T05:13:39+01:00",
+   "mint": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
+   "pair": "6gzcYRrJ6ftABxoHapEnCMYsTs9uBQ8R16YfE1T3ZLeb",
+   "proceeds_usd": 19.609999,
+   "realized_usd": -5.390001,
+   "reason": "time_stop",
+   "side": "SELL",
+   "symbol": "RUSHPAD",
+   "tokens": 89812.399859
+  },
+  {
+   "entry_price": 0.0002094,
+   "entry_time": "2026-12-29T19:42:57+01:00",
+   "exit_price": 0.0002375,
+   "exit_time": "2026-12-30T05:13:39+01:00",
+   "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+   "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+   "proceeds_usd": 27.242869,
+   "realized_usd": 2.242869,
+   "reason": "time_stop",
+   "side": "SELL",
+   "symbol": "QUANT",
+   "tokens": 117047.77422
+  },
+  {
+   "entry_price": 0.0001193,
+   "entry_time": "2026-12-29T19:43:03+01:00",
+   "exit_price": 6.887e-05,
+   "exit_time": "2026-12-30T05:13:39+01:00",
+   "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+   "pair": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
+   "proceeds_usd": 10.399604,
+   "realized_usd": -8.350396,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "symbol": "MOLLOP",
+   "tokens": 154085.104285
+  },
+  {
+   "entry_price": 8.233e-05,
+   "entry_time": "2026-12-29T20:20:29+01:00",
+   "exit_price": 6.429e-05,
+   "exit_time": "2026-12-30T05:13:39+01:00",
+   "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+   "pair": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+   "proceeds_usd": 18.756475,
+   "realized_usd": -6.243525,
+   "reason": "time_stop",
+   "side": "SELL",
+   "symbol": "FIDEL",
+   "tokens": 297701.978885
+  },
+  {
    "entry_price": 0.0007655,
    "entry_time": "2026-12-29T19:43:06+01:00",
    "exit_price": 0.0003748,
@@ -45,7 +101,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T05:13:35+01:00",
+ "generated": "2026-12-30T05:13:42+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
