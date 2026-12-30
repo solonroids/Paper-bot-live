@@ -1,10 +1,10 @@
 {
  "bot_last_loop": "2026-12-30T17:18:31+01:00",
- "cash_usd": 171.395789,
+ "cash_usd": 146.395789,
  "closed_trades": [
   {
-   "entry_price": 0.0002977,
-   "entry_time": "2026-12-30T11:19:20+01:00",
+   "entry_price": 0.0002991,
+   "entry_time": "2026-12-30T17:21:16+01:00",
    "exit_price": 0.0002991,
    "exit_time": "2026-12-30T17:21:06+01:00",
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -213,8 +213,8 @@
    "tokens": 89812.399859
   },
   {
-   "entry_price": 0.0002977,
-   "entry_time": "2026-12-30T11:19:20+01:00",
+   "entry_price": 0.0002991,
+   "entry_time": "2026-12-30T17:21:16+01:00",
    "exit_price": 0.0002378,
    "exit_time": "2026-12-30T05:14:19+01:00",
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -269,8 +269,8 @@
    "tokens": 89812.399859
   },
   {
-   "entry_price": 0.0002977,
-   "entry_time": "2026-12-30T11:19:20+01:00",
+   "entry_price": 0.0002991,
+   "entry_time": "2026-12-30T17:21:16+01:00",
    "exit_price": 0.0002375,
    "exit_time": "2026-12-30T05:13:39+01:00",
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
@@ -283,7 +283,7 @@
    "tokens": 117047.77422
   }
  ],
- "generated": "2026-12-30T17:21:09+01:00",
+ "generated": "2026-12-30T17:21:19+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -365,6 +365,26 @@
    "symbol": "AINN",
    "tokens": 24171.404261901997,
    "tokens_initial": 24171.404261901997,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.00030508200000000003,
+   "entry_liquidity": 41238.43,
+   "entry_mcap": null,
+   "entry_price": 0.0002991,
+   "entry_time": "2026-12-30T17:21:16+01:00",
+   "last_liquidity": 41238.43,
+   "last_price": 0.0002991,
+   "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+   "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "symbol": "QUANT",
+   "tokens": 81945.18195108199,
+   "tokens_initial": 81945.18195108199,
    "tp1_taken": false
   }
  ],
