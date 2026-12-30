@@ -1,7 +1,21 @@
 {
- "bot_last_loop": "2026-12-30T07:37:45+01:00",
- "cash_usd": 178.503748,
+ "bot_last_loop": "2026-12-30T07:38:15+01:00",
+ "cash_usd": 187.316576,
  "closed_trades": [
+  {
+   "entry_price": 0.000142,
+   "entry_time": "2026-12-30T05:14:33+01:00",
+   "exit_price": 0.0002084,
+   "exit_time": "2026-12-30T07:38:15+01:00",
+   "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
+   "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
+   "proceeds_usd": 8.812828,
+   "realized_usd": 2.562828,
+   "reason": "take_profit_1",
+   "side": "SELL_PARTIAL",
+   "symbol": "QUINNIE",
+   "tokens": 43151.063242
+  },
   {
    "entry_price": 0.0003077,
    "entry_time": "2026-12-30T07:17:46+01:00",
@@ -199,7 +213,7 @@
    "tokens": 36343.125625
   }
  ],
- "generated": "2026-12-30T07:37:48+01:00",
+ "generated": "2026-12-30T07:38:18+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -224,7 +238,7 @@
    "tp1_taken": true
   },
   {
-   "cost_remaining_usd": 25.0,
+   "cost_remaining_usd": 18.75,
    "cost_usd": 25.0,
    "dex": "pumpswap",
    "entry_fill_price": 0.00014484,
@@ -232,16 +246,16 @@
    "entry_mcap": null,
    "entry_price": 0.000142,
    "entry_time": "2026-12-30T05:14:33+01:00",
-   "last_liquidity": 29183.65,
-   "last_price": 0.0001936,
+   "last_liquidity": 30317.48,
+   "last_price": 0.0002084,
    "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "pair": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
    "partial_taken": false,
-   "realized_usd": 0.0,
+   "realized_usd": 2.5628,
    "symbol": "QUINNIE",
-   "tokens": 172604.25296879315,
+   "tokens": 129453.18972659486,
    "tokens_initial": 172604.25296879315,
-   "tp1_taken": false
+   "tp1_taken": true
   },
   {
    "cost_remaining_usd": 6.25,
@@ -252,8 +266,8 @@
    "entry_mcap": null,
    "entry_price": 0.0003077,
    "entry_time": "2026-12-30T07:17:46+01:00",
-   "last_liquidity": 54389.04,
-   "last_price": 0.0005865,
+   "last_liquidity": 53486.85,
+   "last_price": 0.0005657,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": true,
@@ -264,6 +278,6 @@
    "tp1_taken": true
   }
  ],
- "realized_pnl_usd": -21.496252,
+ "realized_pnl_usd": -18.933424,
  "starting_balance_usd": 250.0
 }
