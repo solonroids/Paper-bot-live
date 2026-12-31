@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2026-12-31T16:15:05+01:00",
- "cash_usd": 68.52518,
+ "bot_last_loop": "2026-12-31T16:15:50+01:00",
+ "cash_usd": 84.821131,
  "closed_trades": [
+  {
+   "entry_mcap": 111714.62,
+   "entry_price": 0.0001118,
+   "entry_time": "2026-12-31T15:01:17+01:00",
+   "exit_mcap": 75792.08,
+   "exit_price": 7.585e-05,
+   "exit_time": "2026-12-31T16:25:28+01:00",
+   "mint": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
+   "pair": "71GvfE8hk84paYq1syyxs9rkQcQ1FtZCk8jLw7hZcYiw",
+   "proceeds_usd": 16.29595,
+   "realized_usd": -8.70405,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 999236339.6971692,
+   "symbol": "SATP",
+   "tokens": 219229.015399
+  },
   {
    "entry_mcap": 195702.0,
    "entry_price": 0.0001959,
@@ -324,26 +341,9 @@
    "supply": 951140521.6037369,
    "symbol": "MM",
    "tokens": 27502.024149
-  },
-  {
-   "entry_mcap": 576077.63,
-   "entry_price": 0.0005961,
-   "entry_time": "2026-12-31T00:16:19+01:00",
-   "exit_mcap": 1027294.94,
-   "exit_price": 0.001063,
-   "exit_time": "2026-12-31T02:26:43+01:00",
-   "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-   "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-   "proceeds_usd": 10.708289,
-   "realized_usd": 4.458289,
-   "reason": "take_profit_1",
-   "side": "SELL_PARTIAL",
-   "supply": 966411046.8850353,
-   "symbol": "AINN",
-   "tokens": 10279.233317
   }
  ],
- "generated": "2026-12-31T16:15:08+01:00",
+ "generated": "2026-12-31T16:25:31+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 58426.0,
    "entry_price": 6.057e-05,
    "entry_time": "2026-12-31T09:58:26+01:00",
-   "last_liquidity": 24165.97,
-   "last_price": 7.526e-05,
+   "last_liquidity": 24930.93,
+   "last_price": 7.968e-05,
    "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
    "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
    "partial_taken": false,
@@ -377,8 +377,8 @@
    "entry_mcap": 1541425.62,
    "entry_price": 0.001595,
    "entry_time": "2026-12-31T12:21:57+01:00",
-   "last_liquidity": 105188.99,
-   "last_price": 0.001642,
+   "last_liquidity": 104753.14,
+   "last_price": 0.001634,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
@@ -390,27 +390,6 @@
    "tp1_taken": false
   },
   {
-   "cost_remaining_usd": 25.0,
-   "cost_usd": 25.0,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.00011403599999999999,
-   "entry_liquidity": 29159.65,
-   "entry_mcap": 111714.62,
-   "entry_price": 0.0001118,
-   "entry_time": "2026-12-31T15:01:17+01:00",
-   "last_liquidity": 24632.01,
-   "last_price": 8.225e-05,
-   "mint": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
-   "pair": "71GvfE8hk84paYq1syyxs9rkQcQ1FtZCk8jLw7hZcYiw",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 999236339.6971692,
-   "symbol": "SATP",
-   "tokens": 219229.01539864606,
-   "tokens_initial": 219229.01539864606,
-   "tp1_taken": false
-  },
-  {
    "cost_remaining_usd": 6.25,
    "cost_usd": 25.0,
    "dex": "pumpswap",
@@ -419,8 +398,8 @@
    "entry_mcap": 195702.0,
    "entry_price": 0.0001959,
    "entry_time": "2026-12-31T15:42:05+01:00",
-   "last_liquidity": 42053.7,
-   "last_price": 0.0003657,
+   "last_liquidity": 38147.7,
+   "last_price": 0.000302,
    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
    "pair": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
    "partial_taken": true,
@@ -432,6 +411,6 @@
    "tp1_taken": true
   }
  ],
- "realized_pnl_usd": -100.22482,
+ "realized_pnl_usd": -108.928869,
  "starting_balance_usd": 250.0
 }
