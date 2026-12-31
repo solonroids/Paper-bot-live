@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2026-12-31T19:29:33+01:00",
- "cash_usd": 80.993053,
+ "bot_last_loop": "2026-12-31T19:34:50+01:00",
+ "cash_usd": 55.993053,
  "closed_trades": [
   {
    "entry_mcap": 183039.05,
@@ -343,7 +343,7 @@
    "tokens": 83651.207923
   }
  ],
- "generated": "2026-12-31T19:29:36+01:00",
+ "generated": "2026-12-31T19:35:06+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 58426.0,
    "entry_price": 6.057e-05,
    "entry_time": "2026-12-31T09:58:26+01:00",
-   "last_liquidity": 27748.11,
-   "last_price": 9.787e-05,
+   "last_liquidity": 27912.23,
+   "last_price": 9.858e-05,
    "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
    "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
    "partial_taken": false,
@@ -377,8 +377,8 @@
    "entry_mcap": 183039.05,
    "entry_price": 0.000183,
    "entry_time": "2026-12-31T17:54:28+01:00",
-   "last_liquidity": 33723.78,
-   "last_price": 0.0002046,
+   "last_liquidity": 32735.73,
+   "last_price": 0.0001929,
    "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
    "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
    "partial_taken": false,
@@ -388,6 +388,27 @@
    "tokens": 100450.01607200256,
    "tokens_initial": 133933.3547626701,
    "tp1_taken": true
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000150144,
+   "entry_liquidity": 26288.7,
+   "entry_mcap": 145863.91,
+   "entry_price": 0.0001472,
+   "entry_time": "2026-12-31T19:35:03+01:00",
+   "last_liquidity": 26288.7,
+   "last_price": 0.0001472,
+   "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+   "pair": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 990923330.5853257,
+   "symbol": "GABL",
+   "tokens": 166506.82011935208,
+   "tokens_initial": 166506.82011935208,
+   "tp1_taken": false
   }
  ],
  "realized_pnl_usd": -131.506947,
