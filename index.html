@@ -92,7 +92,7 @@
 <h2>Recent closed trades <small id="closedCount"></small></h2>
 <div class="wrap">
   <table>
-    <thead><tr><th>Coin</th><th>Closed</th><th>Reason</th><th>Entry price</th><th>Exit price</th><th>Change</th><th>Held</th><th>Realized P/L</th></tr></thead>
+    <thead><tr><th>Coin</th><th>Closed</th><th>Reason</th><th id="closedEntryHeader">Entry mcap</th><th id="closedExitHeader">Exit mcap</th><th>Change</th><th>Held</th><th>Realized P/L</th></tr></thead>
     <tbody id="closedBody"><tr><td colspan="8" class="empty">Loading…</td></tr></tbody>
   </table>
 </div>
@@ -249,6 +249,8 @@
       var tokens = num(p.tokens) || 0;
       var cost = num(p.cost_remaining_usd);
       var mc = live ? live.mcap : num(p.last_mcap);
+      var supply = num(p.supply);
+      if (px !== null && px !== undefined && supply !== null && supply > 0) mc = px * supply;
       var liq = live ? live.liq : num(p.last_liquidity);
       var emc = num(p.entry_mcap);
       if (emc === null && mc !== null && entry && px) emc = mc * entry / px;
@@ -297,9 +299,17 @@
   function setMetric(id, text) { $(id).textContent = text; }
   function cssEscape(s) { return window.CSS && CSS.escape ? CSS.escape(s) : String(s).replace(/"/g, '\\"'); }
 
+  function closedMcap(x) { var n = num(x); return n === null ? "n/a" : compact(n); }
+
   function renderClosed() {
     var d = state.data; var body = $("closedBody");
     var cs = (d && d.closed_trades) || [];
+    // Older published data has only prices. Use those columns only if no market caps exist.
+    var usePrices = cs.length > 0 && !cs.some(function (t) {
+      return num(t.entry_mcap) !== null || num(t.exit_mcap) !== null;
+    }) && !cs.some(function (t) { return Object.prototype.hasOwnProperty.call(t, "supply"); });
+    $("closedEntryHeader").textContent = usePrices ? "Entry price" : "Entry mcap";
+    $("closedExitHeader").textContent = usePrices ? "Exit price" : "Exit mcap";
     $("closedCount").textContent = cs.length ? "(last " + cs.length + ")" : "";
     if (!cs.length) { body.innerHTML = '<tr><td colspan="8" class="empty">No closed trades yet.</td></tr>'; return; }
     body.innerHTML = cs.map(function (t) {
@@ -309,7 +319,9 @@
       var partial = t.side === "SELL_PARTIAL" ? ' <span class="tag tp">partial</span>' : "";
       return '<tr><td class="coin"><a href="https://dexscreener.com/solana/' + esc(t.mint) + '" target="_blank" rel="noopener">' + esc(t.symbol) + ' ↗</a>' + partial + '</td>' +
         '<td>' + fmtTime(t.exit_time) + '</td><td>' + esc(REASONS[t.reason] || t.reason || "") + '</td>' +
-        '<td>' + price(num(t.entry_price)) + '</td><td>' + price(num(t.exit_price)) + '</td>' +
+        (usePrices
+            ? '<td>' + price(num(t.entry_price)) + '</td><td>' + price(num(t.exit_price)) + '</td>'
+            : '<td>' + closedMcap(t.entry_mcap) + '</td><td>' + closedMcap(t.exit_mcap) + '</td>') +
         '<td class="' + cls(chg) + '">' + pct(chg) + '</td><td>' + held(hh) + '</td>' +
         '<td class="' + cls(r) + '">' + signedUsd(r) + '</td></tr>';
     }).join("");
