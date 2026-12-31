@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2026-12-31T19:34:50+01:00",
- "cash_usd": 55.993053,
+ "bot_last_loop": "2026-12-31T19:35:12+01:00",
+ "cash_usd": 30.993053,
  "closed_trades": [
   {
    "entry_mcap": 183039.05,
@@ -343,7 +343,7 @@
    "tokens": 83651.207923
   }
  ],
- "generated": "2026-12-31T19:35:06+01:00",
+ "generated": "2026-12-31T19:35:15+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -408,6 +408,27 @@
    "symbol": "GABL",
    "tokens": 166506.82011935208,
    "tokens_initial": 166506.82011935208,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 4.2472800000000004e-05,
+   "entry_liquidity": 12972.55,
+   "entry_mcap": 41598.86,
+   "entry_price": 4.164e-05,
+   "entry_time": "2026-12-31T19:35:07+01:00",
+   "last_liquidity": 12972.55,
+   "last_price": 4.164e-05,
+   "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+   "pair": "GznGgu2kAVx38KE4NV22ykWKmjjsXWUi8533N4QUEjtc",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 999011976.0479043,
+   "symbol": "VIRUS",
+   "tokens": 588612.0058013599,
+   "tokens_initial": 588612.0058013599,
    "tp1_taken": false
   }
  ],
