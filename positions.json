@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2026-12-31T16:54:05+01:00",
- "cash_usd": 94.576494,
+ "bot_last_loop": "2026-12-31T16:55:54+01:00",
+ "cash_usd": 69.576494,
  "closed_trades": [
   {
    "entry_mcap": 58426.0,
@@ -343,7 +343,7 @@
    "tokens": 20558.466634
   }
  ],
- "generated": "2026-12-31T16:54:08+01:00",
+ "generated": "2026-12-31T17:01:02+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 58426.0,
    "entry_price": 6.057e-05,
    "entry_time": "2026-12-31T09:58:26+01:00",
-   "last_liquidity": 27984.64,
-   "last_price": 9.84e-05,
+   "last_liquidity": 26115.61,
+   "last_price": 8.684e-05,
    "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
    "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
    "partial_taken": false,
@@ -377,8 +377,8 @@
    "entry_mcap": 1541425.62,
    "entry_price": 0.001595,
    "entry_time": "2026-12-31T12:21:57+01:00",
-   "last_liquidity": 103872.12,
-   "last_price": 0.001616,
+   "last_liquidity": 103412.23,
+   "last_price": 0.001614,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
@@ -398,8 +398,8 @@
    "entry_mcap": 195702.0,
    "entry_price": 0.0001959,
    "entry_time": "2026-12-31T15:42:05+01:00",
-   "last_liquidity": 44991.7,
-   "last_price": 0.0004152,
+   "last_liquidity": 50156.51,
+   "last_price": 0.0005141,
    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
    "pair": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
    "partial_taken": true,
@@ -409,6 +409,27 @@
    "tokens": 31278.463401695553,
    "tokens_initial": 125113.85360678218,
    "tp1_taken": true
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 9.82668e-05,
+   "entry_liquidity": 22629.26,
+   "entry_mcap": 91632.88,
+   "entry_price": 9.634e-05,
+   "entry_time": "2026-12-31T17:00:59+01:00",
+   "last_liquidity": 22629.26,
+   "last_price": 9.634e-05,
+   "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+   "pair": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 951140521.6037369,
+   "symbol": "MM",
+   "tokens": 254409.42413918028,
+   "tokens_initial": 254409.42413918028,
+   "tp1_taken": false
   }
  ],
  "realized_pnl_usd": -105.423506,
