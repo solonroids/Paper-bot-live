@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2026-12-31T09:35:19+01:00",
- "cash_usd": 107.438679,
+ "bot_last_loop": "2026-12-31T09:42:07+01:00",
+ "cash_usd": 82.438679,
  "closed_trades": [
   {
    "entry_mcap": 211914.11,
@@ -343,7 +343,7 @@
    "tokens": 216709.141658
   }
  ],
- "generated": "2026-12-31T09:35:22+01:00",
+ "generated": "2026-12-31T09:42:10+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 1510500.47,
    "entry_price": 0.001563,
    "entry_time": "2026-12-31T04:11:13+01:00",
-   "last_liquidity": 112210.62,
-   "last_price": 0.001896,
+   "last_liquidity": 113988.97,
+   "last_price": 0.001955,
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
    "partial_taken": false,
@@ -377,8 +377,8 @@
    "entry_mcap": 210821.69,
    "entry_price": 0.0002134,
    "entry_time": "2026-12-31T05:19:23+01:00",
-   "last_liquidity": 33074.83,
-   "last_price": 0.0001867,
+   "last_liquidity": 33919.45,
+   "last_price": 0.000196,
    "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
    "pair": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
    "partial_taken": false,
@@ -398,8 +398,8 @@
    "entry_mcap": 278684.17,
    "entry_price": 0.000293,
    "entry_time": "2026-12-31T08:39:52+01:00",
-   "last_liquidity": 37907.38,
-   "last_price": 0.0002628,
+   "last_liquidity": 37603.26,
+   "last_price": 0.0002587,
    "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
    "pair": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
    "partial_taken": false,
@@ -408,6 +408,27 @@
    "symbol": "MM",
    "tokens": 83651.2079234424,
    "tokens_initial": 83651.2079234424,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 25.0,
+   "cost_usd": 25.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000415854,
+   "entry_liquidity": 45566.67,
+   "entry_mcap": 407787.0,
+   "entry_price": 0.0004077,
+   "entry_time": "2026-12-31T09:42:07+01:00",
+   "last_liquidity": 45566.67,
+   "last_price": 0.0004077,
+   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 1000213392.2001472,
+   "symbol": "faucet",
+   "tokens": 60117.25268964589,
+   "tokens_initial": 60117.25268964589,
    "tp1_taken": false
   }
  ],
