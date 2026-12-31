@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2026-12-31T18:19:36+01:00",
- "cash_usd": 72.546814,
+ "bot_last_loop": "2026-12-31T18:21:59+01:00",
+ "cash_usd": 80.993053,
  "closed_trades": [
+  {
+   "entry_mcap": 183039.05,
+   "entry_price": 0.000183,
+   "entry_time": "2026-12-31T17:54:28+01:00",
+   "exit_mcap": 257454.93,
+   "exit_price": 0.0002574,
+   "exit_time": "2026-12-31T18:21:59+01:00",
+   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
+   "proceeds_usd": 8.446239,
+   "realized_usd": 2.196239,
+   "reason": "take_profit_1",
+   "side": "SELL_PARTIAL",
+   "supply": 1000213392.2001472,
+   "symbol": "faucet",
+   "tokens": 33483.338691
+  },
   {
    "entry_mcap": 1541425.62,
    "entry_price": 0.001595,
@@ -324,26 +341,9 @@
    "supply": 951140521.6037369,
    "symbol": "MM",
    "tokens": 83651.207923
-  },
-  {
-   "entry_mcap": 211914.11,
-   "entry_price": 0.0002228,
-   "entry_time": "2026-12-31T00:29:27+01:00",
-   "exit_mcap": 221235.29,
-   "exit_price": 0.0002326,
-   "exit_time": "2026-12-31T06:29:31+01:00",
-   "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-   "pair": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
-   "proceeds_usd": 18.807094,
-   "realized_usd": 0.057094,
-   "reason": "time_stop",
-   "side": "SELL",
-   "supply": 951140521.6037369,
-   "symbol": "MM",
-   "tokens": 82506.072447
   }
  ],
- "generated": "2026-12-31T18:19:39+01:00",
+ "generated": "2026-12-31T18:22:02+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 58426.0,
    "entry_price": 6.057e-05,
    "entry_time": "2026-12-31T09:58:26+01:00",
-   "last_liquidity": 24869.67,
-   "last_price": 8.058e-05,
+   "last_liquidity": 24784.89,
+   "last_price": 7.979e-05,
    "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
    "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
    "partial_taken": false,
@@ -369,7 +369,7 @@
    "tp1_taken": true
   },
   {
-   "cost_remaining_usd": 25.0,
+   "cost_remaining_usd": 18.75,
    "cost_usd": 25.0,
    "dex": "pumpswap",
    "entry_fill_price": 0.00018666,
@@ -377,19 +377,19 @@
    "entry_mcap": 183039.05,
    "entry_price": 0.000183,
    "entry_time": "2026-12-31T17:54:28+01:00",
-   "last_liquidity": 35347.09,
-   "last_price": 0.0002263,
+   "last_liquidity": 37786.0,
+   "last_price": 0.0002574,
    "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
    "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
    "partial_taken": false,
-   "realized_usd": 0.0,
+   "realized_usd": 2.1962,
    "supply": 1000213392.2001472,
    "symbol": "faucet",
-   "tokens": 133933.3547626701,
+   "tokens": 100450.01607200256,
    "tokens_initial": 133933.3547626701,
-   "tp1_taken": false
+   "tp1_taken": true
   }
  ],
- "realized_pnl_usd": -133.703186,
+ "realized_pnl_usd": -131.506947,
  "starting_balance_usd": 250.0
 }
