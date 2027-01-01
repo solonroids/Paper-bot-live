@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-01T06:03:34+01:00",
- "cash_usd": 98.493244,
+ "bot_last_loop": "2027-01-01T06:04:25+01:00",
+ "cash_usd": 106.556162,
  "closed_trades": [
+  {
+   "entry_mcap": 143175.86,
+   "entry_price": 0.0001431,
+   "entry_time": "2027-01-01T05:53:32+01:00",
+   "exit_mcap": 97211.5,
+   "exit_price": 9.716e-05,
+   "exit_time": "2027-01-01T06:04:25+01:00",
+   "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "pair": "9pvDYju3ytb24MX14z8YC8GGsbw1fiuFLxXhGLbWMgtq",
+   "proceeds_usd": 8.062918,
+   "realized_usd": -4.297082,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 1000530085.9598854,
+   "symbol": "Mogwarts",
+   "tokens": 84679.574136
+  },
   {
    "entry_mcap": 282314.37,
    "entry_price": 0.0002826,
@@ -324,26 +341,9 @@
    "supply": 998989280.245023,
    "symbol": "SAM",
    "tokens": 31278.463402
-  },
-  {
-   "entry_mcap": 476501.66,
-   "entry_price": 0.0004764,
-   "entry_time": "2026-12-31T13:49:17+01:00",
-   "exit_mcap": 284660.73,
-   "exit_price": 0.0002846,
-   "exit_time": "2026-12-31T15:42:04+01:00",
-   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-   "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
-   "proceeds_usd": 14.349245,
-   "realized_usd": -10.650755,
-   "reason": "stop_loss",
-   "side": "SELL",
-   "supply": 1000213392.2001472,
-   "symbol": "faucet",
-   "tokens": 51447.951137
   }
  ],
- "generated": "2027-01-01T06:03:37+01:00",
+ "generated": "2027-01-01T06:04:28+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 467778.82,
    "entry_price": 0.0004681,
    "entry_time": "2027-01-01T05:10:36+01:00",
-   "last_liquidity": 54293.12,
-   "last_price": 0.0004902,
+   "last_liquidity": 53151.0,
+   "last_price": 0.00047,
    "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
    "pair": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
    "partial_taken": false,
@@ -367,29 +367,8 @@
    "tokens": 25803.100560882333,
    "tokens_initial": 25803.100560882333,
    "tp1_taken": false
-  },
-  {
-   "cost_remaining_usd": 12.36,
-   "cost_usd": 12.36,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.00014596200000000002,
-   "entry_liquidity": 24732.9,
-   "entry_mcap": 143175.86,
-   "entry_price": 0.0001431,
-   "entry_time": "2027-01-01T05:53:32+01:00",
-   "last_liquidity": 23015.12,
-   "last_price": 0.0001257,
-   "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
-   "pair": "9pvDYju3ytb24MX14z8YC8GGsbw1fiuFLxXhGLbWMgtq",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 1000530085.9598854,
-   "symbol": "Mogwarts",
-   "tokens": 84679.57413573394,
-   "tokens_initial": 84679.57413573394,
-   "tp1_taken": false
   }
  ],
- "realized_pnl_usd": -126.826756,
+ "realized_pnl_usd": -131.123838,
  "starting_balance_usd": 250.0
 }
