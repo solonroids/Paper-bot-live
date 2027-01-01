@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-01T15:57:56+01:00",
- "cash_usd": 112.373334,
+ "bot_last_loop": "2027-01-01T15:59:59+01:00",
+ "cash_usd": 101.133334,
  "closed_trades": [
   {
    "entry_mcap": 135087.59,
@@ -343,10 +343,32 @@
    "tokens": 101163.133241
   }
  ],
- "generated": "2027-01-01T15:57:59+01:00",
+ "generated": "2027-01-01T16:00:02+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [],
+ "positions": [
+  {
+   "cost_remaining_usd": 11.24,
+   "cost_usd": 11.24,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000230112,
+   "entry_liquidity": 33310.5,
+   "entry_mcap": 225251.0,
+   "entry_price": 0.0002256,
+   "entry_time": "2027-01-01T15:59:59+01:00",
+   "last_liquidity": 33310.5,
+   "last_price": 0.0002256,
+   "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+   "pair": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 998453014.1843971,
+   "symbol": "MARGARET",
+   "tokens": 48845.77944653038,
+   "tokens_initial": 48845.77944653038,
+   "tp1_taken": false
+  }
+ ],
  "realized_pnl_usd": -137.626666,
  "starting_balance_usd": 250.0
 }
