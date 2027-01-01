@@ -1,5 +1,5 @@
 {
- "bot_last_loop": "2027-01-01T03:53:34+01:00",
+ "bot_last_loop": "2027-01-01T04:03:35+01:00",
  "cash_usd": 123.173244,
  "closed_trades": [
   {
@@ -343,7 +343,7 @@
    "tokens": 51447.951137
   }
  ],
- "generated": "2027-01-01T03:53:37+01:00",
+ "generated": "2027-01-01T04:03:38+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [],
