@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-01T05:42:32+01:00",
- "cash_usd": 110.853244,
+ "bot_last_loop": "2027-01-01T05:53:33+01:00",
+ "cash_usd": 98.493244,
  "closed_trades": [
   {
    "entry_mcap": 282314.37,
@@ -343,7 +343,7 @@
    "tokens": 51447.951137
   }
  ],
- "generated": "2027-01-01T05:45:11+01:00",
+ "generated": "2027-01-01T05:53:36+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 467778.82,
    "entry_price": 0.0004681,
    "entry_time": "2027-01-01T05:10:36+01:00",
-   "last_liquidity": 56229.76,
-   "last_price": 0.0005259,
+   "last_liquidity": 54468.91,
+   "last_price": 0.0004942,
    "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
    "pair": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
    "partial_taken": false,
@@ -366,6 +366,27 @@
    "symbol": "$LEANBOY",
    "tokens": 25803.100560882333,
    "tokens_initial": 25803.100560882333,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 12.36,
+   "cost_usd": 12.36,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.00014596200000000002,
+   "entry_liquidity": 24732.9,
+   "entry_mcap": 143175.86,
+   "entry_price": 0.0001431,
+   "entry_time": "2027-01-01T05:53:32+01:00",
+   "last_liquidity": 24732.9,
+   "last_price": 0.0001431,
+   "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "pair": "9pvDYju3ytb24MX14z8YC8GGsbw1fiuFLxXhGLbWMgtq",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 1000530085.9598854,
+   "symbol": "Mogwarts",
+   "tokens": 84679.57413573394,
+   "tokens_initial": 84679.57413573394,
    "tp1_taken": false
   }
  ],
