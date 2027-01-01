@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-01T15:27:10+01:00",
- "cash_usd": 115.809977,
+ "bot_last_loop": "2027-01-01T15:27:23+01:00",
+ "cash_usd": 104.229977,
  "closed_trades": [
   {
    "entry_mcap": 467778.82,
@@ -343,10 +343,32 @@
    "tokens": 219229.015399
   }
  ],
- "generated": "2027-01-01T15:27:13+01:00",
+ "generated": "2027-01-01T15:27:27+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [],
+ "positions": [
+  {
+   "cost_remaining_usd": 11.58,
+   "cost_usd": 11.58,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000138006,
+   "entry_liquidity": 31936.46,
+   "entry_mcap": 135087.59,
+   "entry_price": 0.0001353,
+   "entry_time": "2027-01-01T15:27:18+01:00",
+   "last_liquidity": 31936.46,
+   "last_price": 0.0001353,
+   "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+   "pair": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 998430059.5238097,
+   "symbol": "DIABLO",
+   "tokens": 83909.39524368505,
+   "tokens_initial": 83909.39524368505,
+   "tp1_taken": false
+  }
+ ],
  "realized_pnl_usd": -134.190023,
  "starting_balance_usd": 250.0
 }
