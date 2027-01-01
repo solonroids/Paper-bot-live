@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-01T03:10:12+01:00",
- "cash_usd": 112.605052,
+ "bot_last_loop": "2027-01-01T03:12:45+01:00",
+ "cash_usd": 123.173244,
  "closed_trades": [
+  {
+   "entry_mcap": 282314.37,
+   "entry_price": 0.0002826,
+   "entry_time": "2026-12-31T23:12:42+01:00",
+   "exit_mcap": 226171.17,
+   "exit_price": 0.0002264,
+   "exit_time": "2027-01-01T03:19:37+01:00",
+   "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+   "pair": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
+   "proceeds_usd": 10.568192,
+   "realized_usd": -3.161808,
+   "reason": "time_stop",
+   "side": "SELL",
+   "supply": 998989280.245023,
+   "symbol": "SAM",
+   "tokens": 47631.93317
+  },
   {
    "entry_mcap": 212998.91,
    "entry_price": 0.0002134,
@@ -324,51 +341,12 @@
    "supply": 1000213392.2001472,
    "symbol": "faucet",
    "tokens": 51447.951137
-  },
-  {
-   "entry_mcap": 118415.34,
-   "entry_price": 0.0001195,
-   "entry_time": "2026-12-31T15:10:57+01:00",
-   "exit_mcap": 78659.49,
-   "exit_price": 7.938e-05,
-   "exit_time": "2026-12-31T15:34:33+01:00",
-   "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-   "pair": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
-   "proceeds_usd": 15.955452,
-   "realized_usd": -9.044548,
-   "reason": "stop_loss",
-   "side": "SELL",
-   "supply": 990923330.5853257,
-   "symbol": "GABL",
-   "tokens": 205102.961687
   }
  ],
- "generated": "2027-01-01T03:10:15+01:00",
+ "generated": "2027-01-01T03:19:40+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [
-  {
-   "cost_remaining_usd": 13.73,
-   "cost_usd": 13.73,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.00028825199999999996,
-   "entry_liquidity": 39054.98,
-   "entry_mcap": 282314.37,
-   "entry_price": 0.0002826,
-   "entry_time": "2026-12-31T23:12:42+01:00",
-   "last_liquidity": 37084.98,
-   "last_price": 0.00025,
-   "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
-   "pair": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 998989280.245023,
-   "symbol": "SAM",
-   "tokens": 47631.933169587726,
-   "tokens_initial": 47631.933169587726,
-   "tp1_taken": false
-  }
- ],
- "realized_pnl_usd": -123.664948,
+ "positions": [],
+ "realized_pnl_usd": -126.826756,
  "starting_balance_usd": 250.0
 }
