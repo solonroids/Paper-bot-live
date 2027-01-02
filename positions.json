@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T00:55:04+01:00",
- "cash_usd": 90.916748,
+ "bot_last_loop": "2027-01-02T01:03:42+01:00",
+ "cash_usd": 102.908246,
  "closed_trades": [
+  {
+   "entry_mcap": 309634.17,
+   "entry_price": 0.0003102,
+   "entry_time": "2027-01-01T21:02:29+01:00",
+   "exit_mcap": 355849.71,
+   "exit_price": 0.0003565,
+   "exit_time": "2027-01-02T01:03:42+01:00",
+   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "pair": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+   "proceeds_usd": 11.991499,
+   "realized_usd": 1.131499,
+   "reason": "time_stop",
+   "side": "SELL",
+   "supply": 998175916.9100941,
+   "symbol": "LM",
+   "tokens": 34323.207039
+  },
   {
    "entry_mcap": 175674.06,
    "entry_price": 0.0001757,
@@ -324,51 +341,12 @@
    "supply": 966411046.8850353,
    "symbol": "AINN",
    "tokens": 15366.648227
-  },
-  {
-   "entry_mcap": 208756.67,
-   "entry_price": 0.0002089,
-   "entry_time": "2026-12-31T17:54:24+01:00",
-   "exit_mcap": 102629.53,
-   "exit_price": 0.0001027,
-   "exit_time": "2026-12-31T17:57:47+01:00",
-   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-   "pair": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-   "proceeds_usd": 11.808587,
-   "realized_usd": -13.191413,
-   "reason": "stop_loss",
-   "side": "SELL",
-   "supply": 999313868.6131387,
-   "symbol": "$LEANBOY",
-   "tokens": 117327.926862
   }
  ],
- "generated": "2027-01-02T00:55:07+01:00",
+ "generated": "2027-01-02T01:03:45+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [
-  {
-   "cost_remaining_usd": 10.86,
-   "cost_usd": 10.86,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.000316404,
-   "entry_liquidity": 39613.88,
-   "entry_mcap": 309634.17,
-   "entry_price": 0.0003102,
-   "entry_time": "2027-01-01T21:02:29+01:00",
-   "last_liquidity": 42628.67,
-   "last_price": 0.0003406,
-   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-   "pair": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 998175916.9100941,
-   "symbol": "LM",
-   "tokens": 34323.20703910191,
-   "tokens_initial": 34323.20703910191,
-   "tp1_taken": false
-  }
- ],
- "realized_pnl_usd": -148.223252,
+ "positions": [],
+ "realized_pnl_usd": -147.091754,
  "starting_balance_usd": 250.0
 }
