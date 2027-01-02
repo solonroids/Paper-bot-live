@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T09:03:41+01:00",
- "cash_usd": 79.28283,
+ "bot_last_loop": "2027-01-02T09:11:59+01:00",
+ "cash_usd": 86.32457,
  "closed_trades": [
+  {
+   "entry_mcap": 350685.49,
+   "entry_price": 0.0003512,
+   "entry_time": "2027-01-02T08:24:21+01:00",
+   "exit_mcap": 257022.91,
+   "exit_price": 0.0002574,
+   "exit_time": "2027-01-02T09:11:59+01:00",
+   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "pair": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
+   "proceeds_usd": 7.041739,
+   "realized_usd": -2.958261,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 998534994.0688019,
+   "symbol": "Willow",
+   "tokens": 27915.494216
+  },
   {
    "entry_mcap": 75864.0,
    "entry_price": 7.586e-05,
@@ -324,51 +341,12 @@
    "supply": 1000213392.2001472,
    "symbol": "faucet",
    "tokens": 30874.228144
-  },
-  {
-   "entry_mcap": 58426.0,
-   "entry_price": 6.057e-05,
-   "entry_time": "2026-12-31T09:58:26+01:00",
-   "exit_mcap": 67155.66,
-   "exit_price": 6.962e-05,
-   "exit_time": "2026-12-31T21:31:34+01:00",
-   "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-   "pair": "5FLPhfFhbntbwgzbhBfz2DbiWXvZtatxNRsAmHVCGKsu",
-   "proceeds_usd": 20.706353,
-   "realized_usd": 1.956353,
-   "reason": "time_stop",
-   "side": "SELL",
-   "supply": 964602938.7485554,
-   "symbol": "ZMASK",
-   "tokens": 303489.399722
   }
  ],
- "generated": "2027-01-02T09:03:44+01:00",
+ "generated": "2027-01-02T09:12:02+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [
-  {
-   "cost_remaining_usd": 10.0,
-   "cost_usd": 10.0,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.00035822400000000003,
-   "entry_liquidity": 40532.17,
-   "entry_mcap": 350685.49,
-   "entry_price": 0.0003512,
-   "entry_time": "2027-01-02T08:24:21+01:00",
-   "last_liquidity": 36722.17,
-   "last_price": 0.0002912,
-   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
-   "pair": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 998534994.0688019,
-   "symbol": "Willow",
-   "tokens": 27915.494215909595,
-   "tokens_initial": 27915.494215909595,
-   "tp1_taken": false
-  }
- ],
- "realized_pnl_usd": -160.71717,
+ "positions": [],
+ "realized_pnl_usd": -163.67543,
  "starting_balance_usd": 250.0
 }
