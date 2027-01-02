@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-02T04:55:41+01:00",
- "cash_usd": 74.625149,
+ "bot_last_loop": "2027-01-02T05:02:29+01:00",
+ "cash_usd": 64.625149,
  "closed_trades": [
   {
    "entry_mcap": 238626.77,
@@ -343,7 +343,7 @@
    "tokens": 588612.005801
   }
  ],
- "generated": "2027-01-02T04:55:44+01:00",
+ "generated": "2027-01-02T05:02:32+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 75864.0,
    "entry_price": 7.586e-05,
    "entry_time": "2027-01-02T04:43:22+01:00",
-   "last_liquidity": 25241.04,
-   "last_price": 8.077e-05,
+   "last_liquidity": 25017.46,
+   "last_price": 7.956e-05,
    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
    "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
    "partial_taken": false,
@@ -377,8 +377,8 @@
    "entry_mcap": 585994.61,
    "entry_price": 0.0005867,
    "entry_time": "2027-01-02T04:55:41+01:00",
-   "last_liquidity": 52348.24,
-   "last_price": 0.0005867,
+   "last_liquidity": 53499.44,
+   "last_price": 0.0006092,
    "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
    "pair": "8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9",
    "partial_taken": false,
@@ -387,6 +387,27 @@
    "symbol": "LiveWar",
    "tokens": 16710.28049876845,
    "tokens_initial": 16710.28049876845,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 10.0,
+   "cost_usd": 10.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000313344,
+   "entry_liquidity": 52633.87,
+   "entry_mcap": 306717.71,
+   "entry_price": 0.0003072,
+   "entry_time": "2027-01-02T05:02:29+01:00",
+   "last_liquidity": 52633.87,
+   "last_price": 0.0003072,
+   "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+   "pair": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 998430059.5238097,
+   "symbol": "DIABLO",
+   "tokens": 31913.807189542484,
+   "tokens_initial": 31913.807189542484,
    "tp1_taken": false
   }
  ],
