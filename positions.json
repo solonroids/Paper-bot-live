@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T08:35:57+01:00",
- "cash_usd": 68.248882,
+ "bot_last_loop": "2027-01-02T08:43:35+01:00",
+ "cash_usd": 79.28283,
  "closed_trades": [
+  {
+   "entry_mcap": 75864.0,
+   "entry_price": 7.586e-05,
+   "entry_time": "2027-01-02T04:43:22+01:00",
+   "exit_mcap": 87124.59,
+   "exit_price": 8.712e-05,
+   "exit_time": "2027-01-02T08:43:34+01:00",
+   "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+   "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
+   "proceeds_usd": 11.033948,
+   "realized_usd": 1.033948,
+   "reason": "time_stop",
+   "side": "SELL",
+   "supply": 1000052728.7107831,
+   "symbol": "GG",
+   "tokens": 129237.036233
+  },
   {
    "entry_mcap": 306717.71,
    "entry_price": 0.0003072,
@@ -324,50 +341,12 @@
    "supply": 964602938.7485554,
    "symbol": "ZMASK",
    "tokens": 303489.399722
-  },
-  {
-   "entry_mcap": 183039.05,
-   "entry_price": 0.000183,
-   "entry_time": "2026-12-31T17:54:28+01:00",
-   "exit_mcap": 379981.07,
-   "exit_price": 0.0003799,
-   "exit_time": "2026-12-31T21:12:39+01:00",
-   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-   "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
-   "proceeds_usd": 37.397742,
-   "realized_usd": 18.647742,
-   "reason": "take_profit_half",
-   "side": "SELL",
-   "supply": 1000213392.2001472,
-   "symbol": "faucet",
-   "tokens": 100450.016072
   }
  ],
- "generated": "2027-01-02T08:36:00+01:00",
+ "generated": "2027-01-02T08:43:38+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
-  {
-   "cost_remaining_usd": 10.0,
-   "cost_usd": 10.0,
-   "dex": "pumpswap",
-   "entry_fill_price": 7.73772e-05,
-   "entry_liquidity": 24373.78,
-   "entry_mcap": 75864.0,
-   "entry_price": 7.586e-05,
-   "entry_time": "2027-01-02T04:43:22+01:00",
-   "last_liquidity": 25792.32,
-   "last_price": 8.411e-05,
-   "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
-   "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 1000052728.7107831,
-   "symbol": "GG",
-   "tokens": 129237.03623289548,
-   "tokens_initial": 129237.03623289548,
-   "tp1_taken": false
-  },
   {
    "cost_remaining_usd": 10.0,
    "cost_usd": 10.0,
@@ -377,8 +356,8 @@
    "entry_mcap": 350685.49,
    "entry_price": 0.0003512,
    "entry_time": "2027-01-02T08:24:21+01:00",
-   "last_liquidity": 38748.95,
-   "last_price": 0.0003229,
+   "last_liquidity": 37815.59,
+   "last_price": 0.0003091,
    "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
    "pair": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
    "partial_taken": false,
@@ -390,6 +369,6 @@
    "tp1_taken": false
   }
  ],
- "realized_pnl_usd": -161.751118,
+ "realized_pnl_usd": -160.71717,
  "starting_balance_usd": 250.0
 }
