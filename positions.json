@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-02T04:53:24+01:00",
- "cash_usd": 84.625149,
+ "bot_last_loop": "2027-01-02T04:55:41+01:00",
+ "cash_usd": 74.625149,
  "closed_trades": [
   {
    "entry_mcap": 238626.77,
@@ -343,7 +343,7 @@
    "tokens": 588612.005801
   }
  ],
- "generated": "2027-01-02T04:53:27+01:00",
+ "generated": "2027-01-02T04:55:44+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 75864.0,
    "entry_price": 7.586e-05,
    "entry_time": "2027-01-02T04:43:22+01:00",
-   "last_liquidity": 23289.28,
-   "last_price": 6.963e-05,
+   "last_liquidity": 25241.04,
+   "last_price": 8.077e-05,
    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
    "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
    "partial_taken": false,
@@ -366,6 +366,27 @@
    "symbol": "GG",
    "tokens": 129237.03623289548,
    "tokens_initial": 129237.03623289548,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 10.0,
+   "cost_usd": 10.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.000598434,
+   "entry_liquidity": 52348.24,
+   "entry_mcap": 585994.61,
+   "entry_price": 0.0005867,
+   "entry_time": "2027-01-02T04:55:41+01:00",
+   "last_liquidity": 52348.24,
+   "last_price": 0.0005867,
+   "mint": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
+   "pair": "8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 998797700.7823727,
+   "symbol": "LiveWar",
+   "tokens": 16710.28049876845,
+   "tokens_initial": 16710.28049876845,
    "tp1_taken": false
   }
  ],
