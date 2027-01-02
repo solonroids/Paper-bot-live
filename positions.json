@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-02T04:39:21+01:00",
- "cash_usd": 94.625149,
+ "bot_last_loop": "2027-01-02T04:43:22+01:00",
+ "cash_usd": 84.625149,
  "closed_trades": [
   {
    "entry_mcap": 238626.77,
@@ -343,10 +343,32 @@
    "tokens": 588612.005801
   }
  ],
- "generated": "2027-01-02T04:39:24+01:00",
+ "generated": "2027-01-02T04:43:25+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [],
+ "positions": [
+  {
+   "cost_remaining_usd": 10.0,
+   "cost_usd": 10.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 7.73772e-05,
+   "entry_liquidity": 24373.78,
+   "entry_mcap": 75864.0,
+   "entry_price": 7.586e-05,
+   "entry_time": "2027-01-02T04:43:22+01:00",
+   "last_liquidity": 24373.78,
+   "last_price": 7.586e-05,
+   "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+   "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 1000052728.7107831,
+   "symbol": "GG",
+   "tokens": 129237.03623289548,
+   "tokens_initial": 129237.03623289548,
+   "tp1_taken": false
+  }
+ ],
  "realized_pnl_usd": -155.374851,
  "starting_balance_usd": 250.0
 }
