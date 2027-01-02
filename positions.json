@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T05:24:23+01:00",
- "cash_usd": 71.252546,
+ "bot_last_loop": "2027-01-02T05:30:50+01:00",
+ "cash_usd": 78.248882,
  "closed_trades": [
+  {
+   "entry_mcap": 306717.71,
+   "entry_price": 0.0003072,
+   "entry_time": "2027-01-02T05:02:29+01:00",
+   "exit_mcap": 223348.8,
+   "exit_price": 0.0002237,
+   "exit_time": "2027-01-02T05:30:50+01:00",
+   "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+   "pair": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
+   "proceeds_usd": 6.996336,
+   "realized_usd": -3.003664,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 998430059.5238097,
+   "symbol": "DIABLO",
+   "tokens": 31913.80719
+  },
   {
    "entry_mcap": 585994.61,
    "entry_price": 0.0005867,
@@ -324,26 +341,9 @@
    "supply": 1000213392.2001472,
    "symbol": "faucet",
    "tokens": 100450.016072
-  },
-  {
-   "entry_mcap": 145863.91,
-   "entry_price": 0.0001472,
-   "entry_time": "2026-12-31T19:35:03+01:00",
-   "exit_mcap": 89262.37,
-   "exit_price": 9.008e-05,
-   "exit_time": "2026-12-31T20:48:10+01:00",
-   "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-   "pair": "GDYJ7L6dy6PgEfuer8pVN9MumoGMnhHJQzKDbxdD2i3N",
-   "proceeds_usd": 14.698956,
-   "realized_usd": -10.301044,
-   "reason": "stop_loss",
-   "side": "SELL",
-   "supply": 990923330.5853257,
-   "symbol": "GABL",
-   "tokens": 166506.820119
   }
  ],
- "generated": "2027-01-02T05:24:26+01:00",
+ "generated": "2027-01-02T05:30:53+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 75864.0,
    "entry_price": 7.586e-05,
    "entry_time": "2027-01-02T04:43:22+01:00",
-   "last_liquidity": 27341.51,
-   "last_price": 9.366e-05,
+   "last_liquidity": 31614.11,
+   "last_price": 0.0001229,
    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
    "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
    "partial_taken": false,
@@ -367,29 +367,8 @@
    "tokens": 129237.03623289548,
    "tokens_initial": 129237.03623289548,
    "tp1_taken": false
-  },
-  {
-   "cost_remaining_usd": 10.0,
-   "cost_usd": 10.0,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.000313344,
-   "entry_liquidity": 52633.87,
-   "entry_mcap": 306717.71,
-   "entry_price": 0.0003072,
-   "entry_time": "2027-01-02T05:02:29+01:00",
-   "last_liquidity": 51731.65,
-   "last_price": 0.0002968,
-   "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
-   "pair": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 998430059.5238097,
-   "symbol": "DIABLO",
-   "tokens": 31913.807189542484,
-   "tokens_initial": 31913.807189542484,
-   "tp1_taken": false
   }
  ],
- "realized_pnl_usd": -158.747454,
+ "realized_pnl_usd": -161.751118,
  "starting_balance_usd": 250.0
 }
