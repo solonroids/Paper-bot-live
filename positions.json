@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T12:53:34+01:00",
- "cash_usd": 63.340216,
+ "bot_last_loop": "2027-01-02T12:58:01+01:00",
+ "cash_usd": 70.320237,
  "closed_trades": [
+  {
+   "entry_mcap": 137149.37,
+   "entry_price": 0.0001374,
+   "entry_time": "2027-01-02T09:45:23+01:00",
+   "exit_mcap": 99637.92,
+   "exit_price": 9.982e-05,
+   "exit_time": "2027-01-02T12:58:01+01:00",
+   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "pair": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+   "proceeds_usd": 6.980021,
+   "realized_usd": -3.019979,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 998175916.9100941,
+   "symbol": "LM",
+   "tokens": 71353.140965
+  },
   {
    "entry_mcap": 384636.99,
    "entry_price": 0.0003851,
@@ -324,50 +341,12 @@
    "supply": 998989280.245023,
    "symbol": "SAM",
    "tokens": 71743.332973
-  },
-  {
-   "entry_mcap": 399125.96,
-   "entry_price": 0.0003994,
-   "entry_time": "2026-12-31T20:49:52+01:00",
-   "exit_mcap": 809244.37,
-   "exit_price": 0.0008098,
-   "exit_time": "2026-12-31T21:49:07+01:00",
-   "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-   "pair": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja",
-   "proceeds_usd": 22.285462,
-   "realized_usd": 10.845462,
-   "reason": "take_profit_half",
-   "side": "SELL",
-   "supply": 999313868.6131387,
-   "symbol": "$LEANBOY",
-   "tokens": 28081.337693
   }
  ],
- "generated": "2027-01-02T12:53:37+01:00",
+ "generated": "2027-01-02T12:58:04+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
-  {
-   "cost_remaining_usd": 10.0,
-   "cost_usd": 10.0,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.00014014800000000001,
-   "entry_liquidity": 27318.91,
-   "entry_mcap": 137149.37,
-   "entry_price": 0.0001374,
-   "entry_time": "2027-01-02T09:45:23+01:00",
-   "last_liquidity": 24062.05,
-   "last_price": 0.0001065,
-   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-   "pair": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 998175916.9100941,
-   "symbol": "LM",
-   "tokens": 71353.14096526528,
-   "tokens_initial": 71353.14096526528,
-   "tp1_taken": false
-  },
   {
    "cost_remaining_usd": 10.0,
    "cost_usd": 10.0,
@@ -377,8 +356,8 @@
    "entry_mcap": 242627.22,
    "entry_price": 0.0002426,
    "entry_time": "2027-01-02T10:25:25+01:00",
-   "last_liquidity": 58694.19,
-   "last_price": 0.0004032,
+   "last_liquidity": 55298.63,
+   "last_price": 0.0003593,
    "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
    "pair": "2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu",
    "partial_taken": false,
@@ -390,6 +369,6 @@
    "tp1_taken": false
   }
  ],
- "realized_pnl_usd": -166.659784,
+ "realized_pnl_usd": -169.679763,
  "starting_balance_usd": 250.0
 }
