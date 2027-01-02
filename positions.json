@@ -1,6 +1,6 @@
 {
- "bot_last_loop": "2027-01-02T08:19:28+01:00",
- "cash_usd": 78.248882,
+ "bot_last_loop": "2027-01-02T08:24:11+01:00",
+ "cash_usd": 68.248882,
  "closed_trades": [
   {
    "entry_mcap": 306717.71,
@@ -343,7 +343,7 @@
    "tokens": 100450.016072
   }
  ],
- "generated": "2027-01-02T08:19:32+01:00",
+ "generated": "2027-01-02T08:24:24+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
  "positions": [
@@ -356,8 +356,8 @@
    "entry_mcap": 75864.0,
    "entry_price": 7.586e-05,
    "entry_time": "2027-01-02T04:43:22+01:00",
-   "last_liquidity": 24200.62,
-   "last_price": 7.471e-05,
+   "last_liquidity": 24997.31,
+   "last_price": 7.933e-05,
    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
    "pair": "2LP6Gh2gL4Ez1Minkr3P9arypMXJLq9pWW96ttoy498q",
    "partial_taken": false,
@@ -366,6 +366,27 @@
    "symbol": "GG",
    "tokens": 129237.03623289548,
    "tokens_initial": 129237.03623289548,
+   "tp1_taken": false
+  },
+  {
+   "cost_remaining_usd": 10.0,
+   "cost_usd": 10.0,
+   "dex": "pumpswap",
+   "entry_fill_price": 0.00035822400000000003,
+   "entry_liquidity": 40532.17,
+   "entry_mcap": 350685.49,
+   "entry_price": 0.0003512,
+   "entry_time": "2027-01-02T08:24:21+01:00",
+   "last_liquidity": 40532.17,
+   "last_price": 0.0003512,
+   "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "pair": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
+   "partial_taken": false,
+   "realized_usd": 0.0,
+   "supply": 998534994.0688019,
+   "symbol": "Willow",
+   "tokens": 27915.494215909595,
+   "tokens_initial": 27915.494215909595,
    "tp1_taken": false
   }
  ],
