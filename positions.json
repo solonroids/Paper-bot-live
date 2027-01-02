@@ -1,7 +1,24 @@
 {
- "bot_last_loop": "2027-01-02T03:35:21+01:00",
- "cash_usd": 88.732875,
+ "bot_last_loop": "2027-01-02T03:48:20+01:00",
+ "cash_usd": 94.625149,
  "closed_trades": [
+  {
+   "entry_mcap": 238626.77,
+   "entry_price": 0.0002386,
+   "entry_time": "2027-01-02T03:35:10+01:00",
+   "exit_mcap": 145616.34,
+   "exit_price": 0.0001456,
+   "exit_time": "2027-01-02T03:48:20+01:00",
+   "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+   "pair": "2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu",
+   "proceeds_usd": 5.892274,
+   "realized_usd": -4.157726,
+   "reason": "stop_loss",
+   "side": "SELL",
+   "supply": 1000112214.069918,
+   "symbol": "CREATE",
+   "tokens": 41294.807948
+  },
   {
    "entry_mcap": 282383.97,
    "entry_price": 0.0002829,
@@ -324,51 +341,12 @@
    "supply": 999011976.0479043,
    "symbol": "VIRUS",
    "tokens": 588612.005801
-  },
-  {
-   "entry_mcap": 183039.05,
-   "entry_price": 0.000183,
-   "entry_time": "2026-12-31T17:54:28+01:00",
-   "exit_mcap": 257454.93,
-   "exit_price": 0.0002574,
-   "exit_time": "2026-12-31T18:21:59+01:00",
-   "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-   "pair": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
-   "proceeds_usd": 8.446239,
-   "realized_usd": 2.196239,
-   "reason": "take_profit_1",
-   "side": "SELL_PARTIAL",
-   "supply": 1000213392.2001472,
-   "symbol": "faucet",
-   "tokens": 33483.338691
   }
  ],
- "generated": "2027-01-02T03:35:24+01:00",
+ "generated": "2027-01-02T03:48:24+01:00",
  "haircut_pct": 0.02,
  "mode": "paper (simulated, no real money)",
- "positions": [
-  {
-   "cost_remaining_usd": 10.05,
-   "cost_usd": 10.05,
-   "dex": "pumpswap",
-   "entry_fill_price": 0.000243372,
-   "entry_liquidity": 43722.19,
-   "entry_mcap": 238626.77,
-   "entry_price": 0.0002386,
-   "entry_time": "2027-01-02T03:35:10+01:00",
-   "last_liquidity": 43798.14,
-   "last_price": 0.0002394,
-   "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
-   "pair": "2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu",
-   "partial_taken": false,
-   "realized_usd": 0.0,
-   "supply": 1000112214.069918,
-   "symbol": "CREATE",
-   "tokens": 41294.80794832602,
-   "tokens_initial": 41294.80794832602,
-   "tp1_taken": false
-  }
- ],
- "realized_pnl_usd": -151.217125,
+ "positions": [],
+ "realized_pnl_usd": -155.374851,
  "starting_balance_usd": 250.0
 }
